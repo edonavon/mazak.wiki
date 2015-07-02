@@ -1,9 +1,9 @@
 Welcome to the mazak wiki!
 
-# Install
+# Getting started
+## Install
 python 2.7 32bit
 wxpython
 pythonocc
-
-# Run
+## Run
 execute main.py
